@@ -56,7 +56,7 @@ pillow==12.3.0
     # via reportlab
 pluggy==1.6.0
     # via pytest
-pyarrow==25.0.1
+pyarrow==26.0.1
     # via skillcorpus (pyproject.toml)
 pydantic==2.13.5
     # via openai
